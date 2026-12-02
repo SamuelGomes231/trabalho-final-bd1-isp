@@ -1,0 +1,342 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1940" height="1340" viewBox="0 0 1940 1340">
+  <defs>
+    <style>
+      .title { font-family: "Segoe UI", Arial, sans-serif; font-size: 23px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-family: "Segoe UI", Arial, sans-serif; font-size: 13.5px; fill: #475569; }
+      .tbl-box { fill: #ffffff; stroke: #0f766e; stroke-width: 2; rx: 6; ry: 6; }
+      .tbl-hdr { fill: #ccfbf1; stroke: #0f766e; stroke-width: 2; }
+      .tbl-title { font-family: "Consolas", "Segoe UI", monospace; font-size: 14px; font-weight: 700; fill: #115e59; text-anchor: middle; }
+      .col-name { font-family: "Consolas", monospace; font-size: 12px; fill: #0f172a; }
+      .col-pk { font-family: "Consolas", monospace; font-size: 12px; font-weight: 700; fill: #0f172a; }
+      .col-type { font-family: "Consolas", monospace; font-size: 11px; fill: #64748b; text-anchor: end; }
+      .badge-pk { fill: #fef08a; stroke: #ca8a04; stroke-width: 1; rx: 3; ry: 3; }
+      .badge-fk { fill: #dbeafe; stroke: #2563eb; stroke-width: 1; rx: 3; ry: 3; }
+      .badge-txt { font-family: "Segoe UI", Arial, sans-serif; font-size: 9.5px; font-weight: 700; fill: #1e293b; text-anchor: middle; }
+      .fk-line { stroke: #475569; stroke-width: 1.8; fill: none; }
+      .fk-lbl-bg { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1; rx: 4; ry: 4; }
+      .fk-lbl { font-family: "Segoe UI", Arial, sans-serif; font-size: 10.5px; font-weight: 600; fill: #334155; text-anchor: middle; }
+      .legend-box { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; rx: 8; ry: 8; }
+      .legend-txt { font-family: "Segoe UI", Arial, sans-serif; font-size: 12.5px; fill: #334155; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="1" dy="2" stdDeviation="2" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="1940" height="1340" fill="#ffffff"/>
+  <text x="60" y="48" class="title">Modelo Físico Relacional (PostgreSQL) — Provedor de Internet (ISP)</text>
+  <text x="60" y="72" class="subtitle">11 Tabelas Relacionadas • Chaves Primárias (PK), Chaves Estrangeiras (FK), Tipos PostgreSQL e Políticas ON DELETE</text>
+  <line x1="60" y1="88" x2="1880" y2="88" stroke="#e2e8f0" stroke-width="1.5"/>
+  <path d="M 220.0 460.0 L 220.0 352.0" class="fk-line" marker-end="url(#arrow)"/>
+  <rect x="174.0" y="396.0" width="92.0" height="20" class="fk-lbl-bg"/>
+  <text x="220.0" y="410.0" class="fk-lbl">1:N RESTRICT</text>
+  <path d="M 520.0 510.0 L 450.0 510.0 L 450.0 158.0 L 380.0 158.0" class="fk-line" marker-end="url(#arrow)"/>
+  <rect x="404.0" y="324.0" width="92.0" height="20" class="fk-lbl-bg"/>
+  <text x="450.0" y="338.0" class="fk-lbl">1:N RESTRICT</text>
+  <path d="M 520.0 532.0 L 450.0 532.0 L 450.0 508.0 L 380.0 508.0" class="fk-line" marker-end="url(#arrow)"/>
+  <rect x="404.0" y="510.0" width="92.0" height="20" class="fk-lbl-bg"/>
+  <text x="450.0" y="524.0" class="fk-lbl">1:N RESTRICT</text>
+  <path d="M 697.5 440.0 L 697.5 330.0" class="fk-line" marker-end="url(#arrow)"/>
+  <rect x="651.5" y="375.0" width="92.0" height="20" class="fk-lbl-bg"/>
+  <text x="697.5" y="389.0" class="fk-lbl">1:N RESTRICT</text>
+  <path d="M 697.5 800.0 L 697.5 682.0" class="fk-line" marker-end="url(#arrow)"/>
+  <rect x="651.5" y="731.0" width="92.0" height="20" class="fk-lbl-bg"/>
+  <text x="697.5" y="745.0" class="fk-lbl">1:N CASCADE</text>
+  <path d="M 697.5 954.0 L 697.5 1040.0" class="fk-line" marker-end="url(#arrow)"/>
+  <rect x="651.5" y="987.0" width="92.0" height="20" class="fk-lbl-bg"/>
+  <text x="697.5" y="1001.0" class="fk-lbl">1:N RESTRICT</text>
+  <path d="M 1030.0 180.0 L 950.0 180.0 L 950.0 488.0 L 875.0 488.0" class="fk-line" marker-end="url(#arrow)"/>
+  <rect x="904.0" y="324.0" width="92.0" height="20" class="fk-lbl-bg"/>
+  <text x="950.0" y="338.0" class="fk-lbl">1:N RESTRICT</text>
+  <path d="M 1520.0 180.0 L 1440.0 180.0 L 1440.0 158.0 L 1360.0 158.0" class="fk-line" marker-end="url(#arrow)"/>
+  <rect x="1394.0" y="159.0" width="92.0" height="20" class="fk-lbl-bg"/>
+  <text x="1440.0" y="173.0" class="fk-lbl">1:N RESTRICT</text>
+  <path d="M 1030.0 510.0 L 952.5 510.0 L 952.5 488.0 L 875.0 488.0" class="fk-line" marker-end="url(#arrow)"/>
+  <rect x="896.8" y="489.0" width="111.5" height="20" class="fk-lbl-bg"/>
+  <text x="952.5" y="503.0" class="fk-lbl">0..1:N SET NULL</text>
+  <path d="M 1030.0 890.0 L 950.0 890.0 L 950.0 488.0 L 875.0 488.0" class="fk-line" marker-end="url(#arrow)"/>
+  <rect x="904.0" y="679.0" width="92.0" height="20" class="fk-lbl-bg"/>
+  <text x="950.0" y="693.0" class="fk-lbl">1:N CASCADE</text>
+  <path d="M 1360.0 912.0 L 1440.0 912.0 L 1440.0 868.0 L 1520.0 868.0" class="fk-line" marker-end="url(#arrow)"/>
+  <rect x="1384.2" y="880.0" width="111.5" height="20" class="fk-lbl-bg"/>
+  <text x="1440.0" y="894.0" class="fk-lbl">0..1:N SET NULL</text>
+  <g filter="url(#shadow)">
+    <rect x="60" y="110" width="320" height="242" class="tbl-box"/>
+    <path d="M 60 116 Q 60 110 66 110 L 374 110 Q 380 110 380 116 L 380 144 L 60 144 Z" class="tbl-hdr"/>
+    <text x="220.0" y="132" class="tbl-title">cliente</text>
+    <rect x="70" y="152" width="22" height="14" class="badge-pk"/>
+    <text x="81" y="162" class="badge-txt">PK</text>
+    <text x="96" y="163" class="col-pk">id_cliente</text>
+    <text x="370" y="163" class="col-type">SERIAL</text>
+    <text x="72" y="185" class="col-name">nome</text>
+    <text x="370" y="185" class="col-type">VARCHAR(120)</text>
+    <text x="72" y="207" class="col-name">tipo_pessoa</text>
+    <text x="370" y="207" class="col-type">CHAR(2)</text>
+    <text x="72" y="229" class="col-name">cpf_cnpj</text>
+    <text x="370" y="229" class="col-type">VARCHAR(18) (UQ)</text>
+    <text x="72" y="251" class="col-name">email</text>
+    <text x="370" y="251" class="col-type">VARCHAR(120) (UQ)</text>
+    <text x="72" y="273" class="col-name">telefone</text>
+    <text x="370" y="273" class="col-type">VARCHAR(20)</text>
+    <text x="72" y="295" class="col-name">data_cadastro</text>
+    <text x="370" y="295" class="col-type">DATE</text>
+    <text x="72" y="317" class="col-name">ativo</text>
+    <text x="370" y="317" class="col-type">BOOLEAN</text>
+    <text x="72" y="339" class="col-name">observacao</text>
+    <text x="370" y="339" class="col-type">VARCHAR(255) (NULL)</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="60" y="460" width="320" height="242" class="tbl-box"/>
+    <path d="M 60 466 Q 60 460 66 460 L 374 460 Q 380 460 380 466 L 380 494 L 60 494 Z" class="tbl-hdr"/>
+    <text x="220.0" y="482" class="tbl-title">endereco</text>
+    <rect x="70" y="502" width="22" height="14" class="badge-pk"/>
+    <text x="81" y="512" class="badge-txt">PK</text>
+    <text x="96" y="513" class="col-pk">id_endereco</text>
+    <text x="370" y="513" class="col-type">SERIAL</text>
+    <rect x="70" y="524" width="22" height="14" class="badge-fk"/>
+    <text x="81" y="534" class="badge-txt">FK</text>
+    <text x="96" y="535" class="col-name">id_cliente</text>
+    <text x="370" y="535" class="col-type">INTEGER</text>
+    <text x="72" y="557" class="col-name">logradouro</text>
+    <text x="370" y="557" class="col-type">VARCHAR(150)</text>
+    <text x="72" y="579" class="col-name">numero</text>
+    <text x="370" y="579" class="col-type">VARCHAR(15)</text>
+    <text x="72" y="601" class="col-name">complemento</text>
+    <text x="370" y="601" class="col-type">VARCHAR(80) (NULL)</text>
+    <text x="72" y="623" class="col-name">bairro</text>
+    <text x="370" y="623" class="col-type">VARCHAR(80)</text>
+    <text x="72" y="645" class="col-name">cidade</text>
+    <text x="370" y="645" class="col-type">VARCHAR(80)</text>
+    <text x="72" y="667" class="col-name">uf</text>
+    <text x="370" y="667" class="col-type">CHAR(2)</text>
+    <text x="72" y="689" class="col-name">cep</text>
+    <text x="370" y="689" class="col-type">CHAR(9)</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="520" y="110" width="355" height="220" class="tbl-box"/>
+    <path d="M 520 116 Q 520 110 526 110 L 869 110 Q 875 110 875 116 L 875 144 L 520 144 Z" class="tbl-hdr"/>
+    <text x="697.5" y="132" class="tbl-title">plano</text>
+    <rect x="530" y="152" width="22" height="14" class="badge-pk"/>
+    <text x="541" y="162" class="badge-txt">PK</text>
+    <text x="556" y="163" class="col-pk">id_plano</text>
+    <text x="865" y="163" class="col-type">SERIAL</text>
+    <text x="532" y="185" class="col-name">nome</text>
+    <text x="865" y="185" class="col-type">VARCHAR(80) (UQ)</text>
+    <text x="532" y="207" class="col-name">velocidade_download_mbps</text>
+    <text x="865" y="207" class="col-type">INTEGER</text>
+    <text x="532" y="229" class="col-name">velocidade_upload_mbps</text>
+    <text x="865" y="229" class="col-type">INTEGER</text>
+    <text x="532" y="251" class="col-name">tecnologia</text>
+    <text x="865" y="251" class="col-type">VARCHAR(10)</text>
+    <text x="532" y="273" class="col-name">valor_mensal</text>
+    <text x="865" y="273" class="col-type">NUMERIC(10,2)</text>
+    <text x="532" y="295" class="col-name">fidelidade_meses</text>
+    <text x="865" y="295" class="col-type">SMALLINT</text>
+    <text x="532" y="317" class="col-name">ativo</text>
+    <text x="865" y="317" class="col-type">BOOLEAN</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="520" y="440" width="355" height="242" class="tbl-box"/>
+    <path d="M 520 446 Q 520 440 526 440 L 869 440 Q 875 440 875 446 L 875 474 L 520 474 Z" class="tbl-hdr"/>
+    <text x="697.5" y="462" class="tbl-title">contrato</text>
+    <rect x="530" y="482" width="22" height="14" class="badge-pk"/>
+    <text x="541" y="492" class="badge-txt">PK</text>
+    <text x="556" y="493" class="col-pk">id_contrato</text>
+    <text x="865" y="493" class="col-type">SERIAL</text>
+    <rect x="530" y="504" width="22" height="14" class="badge-fk"/>
+    <text x="541" y="514" class="badge-txt">FK</text>
+    <text x="556" y="515" class="col-name">id_cliente</text>
+    <text x="865" y="515" class="col-type">INTEGER</text>
+    <rect x="530" y="526" width="22" height="14" class="badge-fk"/>
+    <text x="541" y="536" class="badge-txt">FK</text>
+    <text x="556" y="537" class="col-name">id_endereco</text>
+    <text x="865" y="537" class="col-type">INTEGER</text>
+    <rect x="530" y="548" width="22" height="14" class="badge-fk"/>
+    <text x="541" y="558" class="badge-txt">FK</text>
+    <text x="556" y="559" class="col-name">id_plano</text>
+    <text x="865" y="559" class="col-type">INTEGER</text>
+    <text x="532" y="581" class="col-name">data_inicio</text>
+    <text x="865" y="581" class="col-type">DATE</text>
+    <text x="532" y="603" class="col-name">data_fim</text>
+    <text x="865" y="603" class="col-type">DATE (NULL)</text>
+    <text x="532" y="625" class="col-name">dia_vencimento</text>
+    <text x="865" y="625" class="col-type">SMALLINT</text>
+    <text x="532" y="647" class="col-name">valor_contratado</text>
+    <text x="865" y="647" class="col-type">NUMERIC(10,2)</text>
+    <text x="532" y="669" class="col-name">status</text>
+    <text x="865" y="669" class="col-type">VARCHAR(15)</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="520" y="800" width="355" height="154" class="tbl-box"/>
+    <path d="M 520 806 Q 520 800 526 800 L 869 800 Q 875 800 875 806 L 875 834 L 520 834 Z" class="tbl-hdr"/>
+    <text x="697.5" y="822" class="tbl-title">contrato_servico</text>
+    <rect x="530" y="842" width="22" height="14" class="badge-pk"/>
+    <text x="541" y="852" class="badge-txt">PK</text>
+    <rect x="556" y="842" width="22" height="14" class="badge-fk"/>
+    <text x="567" y="852" class="badge-txt">FK</text>
+    <text x="582" y="853" class="col-pk">id_contrato</text>
+    <text x="865" y="853" class="col-type">INTEGER</text>
+    <rect x="530" y="864" width="22" height="14" class="badge-pk"/>
+    <text x="541" y="874" class="badge-txt">PK</text>
+    <rect x="556" y="864" width="22" height="14" class="badge-fk"/>
+    <text x="567" y="874" class="badge-txt">FK</text>
+    <text x="582" y="875" class="col-pk">id_servico</text>
+    <text x="865" y="875" class="col-type">INTEGER</text>
+    <text x="532" y="897" class="col-name">data_adesao</text>
+    <text x="865" y="897" class="col-type">DATE</text>
+    <text x="532" y="919" class="col-name">valor_cobrado</text>
+    <text x="865" y="919" class="col-type">NUMERIC(10,2)</text>
+    <text x="532" y="941" class="col-name">ativo</text>
+    <text x="865" y="941" class="col-type">BOOLEAN</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="520" y="1040" width="355" height="154" class="tbl-box"/>
+    <path d="M 520 1046 Q 520 1040 526 1040 L 869 1040 Q 875 1040 875 1046 L 875 1074 L 520 1074 Z" class="tbl-hdr"/>
+    <text x="697.5" y="1062" class="tbl-title">servico_adicional</text>
+    <rect x="530" y="1082" width="22" height="14" class="badge-pk"/>
+    <text x="541" y="1092" class="badge-txt">PK</text>
+    <text x="556" y="1093" class="col-pk">id_servico</text>
+    <text x="865" y="1093" class="col-type">SERIAL</text>
+    <text x="532" y="1115" class="col-name">nome</text>
+    <text x="865" y="1115" class="col-type">VARCHAR(80) (UQ)</text>
+    <text x="532" y="1137" class="col-name">descricao</text>
+    <text x="865" y="1137" class="col-type">VARCHAR(255)</text>
+    <text x="532" y="1159" class="col-name">valor_mensal</text>
+    <text x="865" y="1159" class="col-type">NUMERIC(10,2)</text>
+    <text x="532" y="1181" class="col-name">ativo</text>
+    <text x="865" y="1181" class="col-type">BOOLEAN</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="1030" y="110" width="330" height="198" class="tbl-box"/>
+    <path d="M 1030 116 Q 1030 110 1036 110 L 1354 110 Q 1360 110 1360 116 L 1360 144 L 1030 144 Z" class="tbl-hdr"/>
+    <text x="1195.0" y="132" class="tbl-title">fatura</text>
+    <rect x="1040" y="152" width="22" height="14" class="badge-pk"/>
+    <text x="1051" y="162" class="badge-txt">PK</text>
+    <text x="1066" y="163" class="col-pk">id_fatura</text>
+    <text x="1350" y="163" class="col-type">SERIAL</text>
+    <rect x="1040" y="174" width="22" height="14" class="badge-fk"/>
+    <text x="1051" y="184" class="badge-txt">FK</text>
+    <text x="1066" y="185" class="col-name">id_contrato</text>
+    <text x="1350" y="185" class="col-type">INTEGER (UQ)</text>
+    <text x="1042" y="207" class="col-name">competencia</text>
+    <text x="1350" y="207" class="col-type">CHAR(7) (UQ)</text>
+    <text x="1042" y="229" class="col-name">data_emissao</text>
+    <text x="1350" y="229" class="col-type">DATE</text>
+    <text x="1042" y="251" class="col-name">data_vencimento</text>
+    <text x="1350" y="251" class="col-type">DATE</text>
+    <text x="1042" y="273" class="col-name">valor_total</text>
+    <text x="1350" y="273" class="col-type">NUMERIC(10,2)</text>
+    <text x="1042" y="295" class="col-name">status</text>
+    <text x="1350" y="295" class="col-type">VARCHAR(15)</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="1520" y="110" width="345" height="176" class="tbl-box"/>
+    <path d="M 1520 116 Q 1520 110 1526 110 L 1859 110 Q 1865 110 1865 116 L 1865 144 L 1520 144 Z" class="tbl-hdr"/>
+    <text x="1692.5" y="132" class="tbl-title">pagamento</text>
+    <rect x="1530" y="152" width="22" height="14" class="badge-pk"/>
+    <text x="1541" y="162" class="badge-txt">PK</text>
+    <text x="1556" y="163" class="col-pk">id_pagamento</text>
+    <text x="1855" y="163" class="col-type">SERIAL</text>
+    <rect x="1530" y="174" width="22" height="14" class="badge-fk"/>
+    <text x="1541" y="184" class="badge-txt">FK</text>
+    <text x="1556" y="185" class="col-name">id_fatura</text>
+    <text x="1855" y="185" class="col-type">INTEGER</text>
+    <text x="1532" y="207" class="col-name">data_pagamento</text>
+    <text x="1855" y="207" class="col-type">TIMESTAMP</text>
+    <text x="1532" y="229" class="col-name">valor_pago</text>
+    <text x="1855" y="229" class="col-type">NUMERIC(10,2)</text>
+    <text x="1532" y="251" class="col-name">forma_pagamento</text>
+    <text x="1855" y="251" class="col-type">VARCHAR(15)</text>
+    <text x="1532" y="273" class="col-name">codigo_transacao</text>
+    <text x="1855" y="273" class="col-type">VARCHAR(60) (UQ)</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="1030" y="440" width="330" height="242" class="tbl-box"/>
+    <path d="M 1030 446 Q 1030 440 1036 440 L 1354 440 Q 1360 440 1360 446 L 1360 474 L 1030 474 Z" class="tbl-hdr"/>
+    <text x="1195.0" y="462" class="tbl-title">equipamento</text>
+    <rect x="1040" y="482" width="22" height="14" class="badge-pk"/>
+    <text x="1051" y="492" class="badge-txt">PK</text>
+    <text x="1066" y="493" class="col-pk">id_equipamento</text>
+    <text x="1350" y="493" class="col-type">SERIAL</text>
+    <rect x="1040" y="504" width="22" height="14" class="badge-fk"/>
+    <text x="1051" y="514" class="badge-txt">FK</text>
+    <text x="1066" y="515" class="col-name">id_contrato</text>
+    <text x="1350" y="515" class="col-type">INTEGER (NULL)</text>
+    <text x="1042" y="537" class="col-name">numero_serie</text>
+    <text x="1350" y="537" class="col-type">VARCHAR(50) (UQ)</text>
+    <text x="1042" y="559" class="col-name">mac_address</text>
+    <text x="1350" y="559" class="col-type">CHAR(17) (UQ)</text>
+    <text x="1042" y="581" class="col-name">fabricante</text>
+    <text x="1350" y="581" class="col-type">VARCHAR(60)</text>
+    <text x="1042" y="603" class="col-name">modelo</text>
+    <text x="1350" y="603" class="col-type">VARCHAR(100)</text>
+    <text x="1042" y="625" class="col-name">tipo</text>
+    <text x="1350" y="625" class="col-type">VARCHAR(15)</text>
+    <text x="1042" y="647" class="col-name">data_aquisicao</text>
+    <text x="1350" y="647" class="col-type">DATE</text>
+    <text x="1042" y="669" class="col-name">status</text>
+    <text x="1350" y="669" class="col-type">VARCHAR(15)</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="1030" y="820" width="330" height="264" class="tbl-box"/>
+    <path d="M 1030 826 Q 1030 820 1036 820 L 1354 820 Q 1360 820 1360 826 L 1360 854 L 1030 854 Z" class="tbl-hdr"/>
+    <text x="1195.0" y="842" class="tbl-title">chamado_suporte</text>
+    <rect x="1040" y="862" width="22" height="14" class="badge-pk"/>
+    <text x="1051" y="872" class="badge-txt">PK</text>
+    <text x="1066" y="873" class="col-pk">id_chamado</text>
+    <text x="1350" y="873" class="col-type">SERIAL</text>
+    <rect x="1040" y="884" width="22" height="14" class="badge-fk"/>
+    <text x="1051" y="894" class="badge-txt">FK</text>
+    <text x="1066" y="895" class="col-name">id_contrato</text>
+    <text x="1350" y="895" class="col-type">INTEGER</text>
+    <rect x="1040" y="906" width="22" height="14" class="badge-fk"/>
+    <text x="1051" y="916" class="badge-txt">FK</text>
+    <text x="1066" y="917" class="col-name">id_tecnico</text>
+    <text x="1350" y="917" class="col-type">INTEGER (NULL)</text>
+    <text x="1042" y="939" class="col-name">protocolo</text>
+    <text x="1350" y="939" class="col-type">VARCHAR(25) (UQ)</text>
+    <text x="1042" y="961" class="col-name">categoria</text>
+    <text x="1350" y="961" class="col-type">VARCHAR(25)</text>
+    <text x="1042" y="983" class="col-name">prioridade</text>
+    <text x="1350" y="983" class="col-type">VARCHAR(10)</text>
+    <text x="1042" y="1005" class="col-name">data_abertura</text>
+    <text x="1350" y="1005" class="col-type">TIMESTAMP</text>
+    <text x="1042" y="1027" class="col-name">data_fechamento</text>
+    <text x="1350" y="1027" class="col-type">TIMESTAMP (NULL)</text>
+    <text x="1042" y="1049" class="col-name">status</text>
+    <text x="1350" y="1049" class="col-type">VARCHAR(20)</text>
+    <text x="1042" y="1071" class="col-name">descricao</text>
+    <text x="1350" y="1071" class="col-type">TEXT</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="1520" y="820" width="345" height="198" class="tbl-box"/>
+    <path d="M 1520 826 Q 1520 820 1526 820 L 1859 820 Q 1865 820 1865 826 L 1865 854 L 1520 854 Z" class="tbl-hdr"/>
+    <text x="1692.5" y="842" class="tbl-title">tecnico</text>
+    <rect x="1530" y="862" width="22" height="14" class="badge-pk"/>
+    <text x="1541" y="872" class="badge-txt">PK</text>
+    <text x="1556" y="873" class="col-pk">id_tecnico</text>
+    <text x="1855" y="873" class="col-type">SERIAL</text>
+    <text x="1532" y="895" class="col-name">nome</text>
+    <text x="1855" y="895" class="col-type">VARCHAR(120)</text>
+    <text x="1532" y="917" class="col-name">cpf</text>
+    <text x="1855" y="917" class="col-type">CHAR(14) (UQ)</text>
+    <text x="1532" y="939" class="col-name">email</text>
+    <text x="1855" y="939" class="col-type">VARCHAR(120) (UQ)</text>
+    <text x="1532" y="961" class="col-name">telefone</text>
+    <text x="1855" y="961" class="col-type">VARCHAR(20)</text>
+    <text x="1532" y="983" class="col-name">especialidade</text>
+    <text x="1855" y="983" class="col-type">VARCHAR(15)</text>
+    <text x="1532" y="1005" class="col-name">ativo</text>
+    <text x="1855" y="1005" class="col-type">BOOLEAN</text>
+  </g>
+  <rect x="60" y="1225" width="1820" height="85" class="legend-box"/>
+  <text x="80" y="1251" class="tbl-title" text-anchor="start">LEGENDA DO MODELO FÍSICO</text>
+  <rect x="80" y="1265" width="26" height="16" class="badge-pk"/><text x="93" y="1277" class="badge-txt">PK</text>
+  <text x="114" y="1278" class="legend-txt">Chave Primária</text>
+  <rect x="250" y="1265" width="26" height="16" class="badge-fk"/><text x="263" y="1277" class="badge-txt">FK</text>
+  <text x="284" y="1278" class="legend-txt">Chave Estrangeira (seta aponta para a tabela referenciada)</text>
+  <text x="690" y="1278" class="legend-txt">UQ = Restrição UNIQUE | NULL = Coluna opcional (demais colunas são NOT NULL) | CK = CHECK</text>
+  <text x="80" y="1299" class="subtitle">Estado final consolidado após 02_alteracoes.sql: cliente.observacao adicionada, equipamento.modelo VARCHAR(100) e chk_chamado_resolucao_fechamento.</text>
+</svg>

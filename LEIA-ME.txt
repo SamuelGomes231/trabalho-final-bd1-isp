@@ -1,0 +1,114 @@
+================================================================================
+PROJETO FINAL DE BANCO DE DADOS I (BD1)
+Sistema de Gerenciamento de Provedor de Internet (ISP)
+================================================================================
+
+Instituição : Instituto Federal de Educação, Ciência e Tecnologia de São Paulo
+              (IFSP) - Campus Birigui
+Curso       : Bacharelado em Engenharia de Computação
+Disciplina  : Banco de Dados I
+Professor   : Murilo Varges da Silva
+Aluno       : Samuel Gomes dos Santos
+Repositório : https://github.com/SamuelGomes231/trabalho-final-bd1-isp
+
+--------------------------------------------------------------------------------
+1. AMBIENTE UTILIZADO E FERRAMENTAS CLIENTE
+--------------------------------------------------------------------------------
+- SGBD Utilizado: PostgreSQL 19.0 on x86_64-windows (executado e validado ao vivo)
+- Clientes SQL  : psql (CLI oficial do PostgreSQL 19), pgAdmin 4 ou DBeaver
+- Modelagem     : brModelo v3 (referências visuais em diagramas/*.svg)
+
+--------------------------------------------------------------------------------
+2. CRIAÇÃO DO BANCO DE DADOS E CONEXÃO
+--------------------------------------------------------------------------------
+Via linha de comando (psql):
+  1) Conecte-se ao servidor PostgreSQL com o usuário administrador:
+     psql -U postgres
+
+  2) Crie o banco de dados do projeto:
+     CREATE DATABASE isp_bd1 ENCODING 'UTF8';
+
+  3) Conecte-se ao banco recém-criado:
+     \c isp_bd1
+
+  (Opcionalmente, via terminal direto na pasta do projeto:)
+     psql -U postgres -d isp_bd1
+
+Via pgAdmin 4 / DBeaver:
+  1) Crie um novo banco de dados chamado "isp_bd1" (Encoding UTF8).
+  2) Abra o Query Tool / Editor SQL conectado ao banco "isp_bd1".
+
+--------------------------------------------------------------------------------
+3. ORDEM PADRÃO DE EXECUÇÃO DOS CÓDIGOS SQL
+--------------------------------------------------------------------------------
+Execute os códigos SQL exatamente na sequência abaixo:
+
+  Passo 1 -> 01_estrutura.sql
+             Cria as 11 tabelas, chaves primárias, estrangeiras, UNIQUE e CHECK.
+
+  Passo 2 -> 02_alteracoes.sql
+             Aplica as 3 alterações estruturais (ALTER TABLE) exigidas.
+             * Deve ser executado uma única vez logo após 01_estrutura.sql.
+
+  Passo 3 -> 03_dados.sql
+             Insere a carga inicial de dados exclusivamente fictícios (95 linhas
+             distribuídas nas 11 tabelas).
+
+  Passo 4 -> 04_consultas.sql
+             Executa as 12 consultas SELECT (Q01 a Q12) sobre o ESTADO DE
+             REFERÊNCIA da base (antes das alterações de 05_manipulacao.sql).
+
+  Passo 5 -> 05_manipulacao.sql
+             Executa 3 operações UPDATE e 3 operações DELETE, acompanhadas de
+             consultas SELECT de conferência antes e depois de cada comando.
+
+  Passo 6 -> 06_testes_integridade.sql  [EXECUÇÃO INDIVIDUAL]
+             Contém 6 testes intencionalmente inválidos (T01 a T06) para
+             validar a rejeição de erros pelo PostgreSQL (UNIQUE, FK, NOT NULL,
+             CHECK e ON DELETE RESTRICT).
+             * NÃO execute este arquivo em lote! Execute cada comando
+               individualmente para observar o erro esperado.
+
+  Opcional -> 99_limpeza.sql  [CÓDIGO SQL DESTRUTIVO - APENAS AMBIENTE DE TESTES]
+              Remove todas as 11 tabelas (DROP TABLE IF EXISTS) na ordem
+              inversa de dependência. Não faz parte da execução normal.
+
+Exemplo de execução em lote via psql (Passos 1 a 4 sobre o estado de referência):
+  \i 01_estrutura.sql
+  \i 02_alteracoes.sql
+  \i 03_dados.sql
+  \i 04_consultas.sql
+
+--------------------------------------------------------------------------------
+4. ESTADO DE REFERÊNCIA E COMO REINICIAR O PROJETO
+--------------------------------------------------------------------------------
+- Estado de referência das consultas (Q01–Q12): corresponde exatamente ao banco
+  logo após a execução sequencial de:
+    01_estrutura.sql -> 02_alteracoes.sql -> 03_dados.sql
+
+- Como 05_manipulacao.sql altera registros (reajuste de planos, mudança de
+  status de faturas/chamados e exclusões), caso deseje restaurar o estado de
+  referência original, execute:
+    1) 99_limpeza.sql
+    2) 01_estrutura.sql
+    3) 02_alteracoes.sql
+    4) 03_dados.sql
+
+--------------------------------------------------------------------------------
+5. ESTRUTURA DE ARQUIVOS DO PROJETO
+--------------------------------------------------------------------------------
+- relatorio.pdf                  : Relatório final consolidado do projeto (com evidências).
+- LEIA-ME.txt                    : Este guia de instalação e execução.
+- evidencias/                    : Log completo (execucao_postgresql.log) e capturas
+                                   reais de execução no PostgreSQL 19 (.png).
+- diagramas/                     : Referências visuais (SVG) e espaço para
+                                   fontes/exportações do brModelo (.brM3/.png).
+- docs/                          : Documentação detalhada das Etapas 1, 2 e 3.
+- 01_estrutura.sql               : DDL de criação das 11 tabelas.
+- 02_alteracoes.sql              : DDL de evolução estrutural (ALTER TABLE).
+- 03_dados.sql                   : DML de carga inicial fictícia.
+- 04_consultas.sql               : DQL com as 12 consultas (Q01–Q12).
+- 05_manipulacao.sql             : DML com UPDATEs, DELETEs e conferências.
+- 06_testes_integridade.sql      : Testes de rejeição (execução individual).
+- 99_limpeza.sql                 : Limpeza opcional de ambiente de testes.
+================================================================================

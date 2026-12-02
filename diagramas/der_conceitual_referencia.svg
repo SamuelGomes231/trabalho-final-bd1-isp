@@ -1,0 +1,333 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="1340" viewBox="0 0 2100 1340">
+  <defs>
+    <style>
+      .title { font-family: "Segoe UI", Arial, sans-serif; font-size: 24px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-family: "Segoe UI", Arial, sans-serif; font-size: 14px; fill: #475569; }
+      .ent-box { fill: #ffffff; stroke: #1d4ed8; stroke-width: 2; rx: 6; ry: 6; }
+      .ent-hdr { fill: #dbeafe; stroke: #1d4ed8; stroke-width: 2; }
+      .ent-title { font-family: "Segoe UI", Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #1e3a8a; text-anchor: middle; }
+      .attr-txt { font-family: "Consolas", "Segoe UI", monospace; font-size: 12.5px; fill: #1e293b; }
+      .attr-pk { font-family: "Consolas", "Segoe UI", monospace; font-size: 12.5px; font-weight: 700; fill: #0f172a; text-decoration: underline; }
+      .attr-tag { font-family: "Segoe UI", Arial, sans-serif; font-size: 10.5px; fill: #64748b; }
+      .rel-dia { fill: #fef3c7; stroke: #b45309; stroke-width: 2; }
+      .rel-txt { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #78350f; text-anchor: middle; }
+      .conn { stroke: #475569; stroke-width: 1.8; fill: none; }
+      .card-bg { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1; rx: 4; ry: 4; }
+      .card-txt { font-family: "Consolas", monospace; font-size: 12px; font-weight: 700; fill: #0f172a; text-anchor: middle; }
+      .rel-attr-box { fill: #fffbeb; stroke: #d97706; stroke-width: 1.4; stroke-dasharray: 4 3; rx: 5; ry: 5; }
+      .legend-box { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; rx: 8; ry: 8; }
+      .legend-txt { font-family: "Segoe UI", Arial, sans-serif; font-size: 12.5px; fill: #334155; }
+    </style>
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="1" dy="2" stdDeviation="2" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="2100" height="1340" fill="#ffffff"/>
+  <text x="60" y="48" class="title">DER Conceitual — Sistema de Gerenciamento de Provedor de Internet (ISP)</text>
+  <text x="60" y="72" class="subtitle">Referência visual para montagem no brModelo (Notação Peter Chen / Carlos Heuser) • 10 Entidades Conceituais • 10 Relacionamentos</text>
+  <line x1="60" y1="88" x2="2040" y2="88" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="205.0" y1="350.0" x2="205" y2="435" class="conn"/>
+  <line x1="205" y1="435" x2="205.0" y2="540.0" class="conn"/>
+  <line x1="330.0" y1="300.0" x2="465" y2="360" class="conn"/>
+  <line x1="465" y1="360" x2="620.0" y2="573.0" class="conn"/>
+  <line x1="330.0" y1="630.0" x2="465" y2="635" class="conn"/>
+  <line x1="465" y1="635" x2="620.0" y2="653.0" class="conn"/>
+  <line x1="755.0" y1="330.0" x2="755" y2="415" class="conn"/>
+  <line x1="755" y1="415" x2="755.0" y2="530.0" class="conn"/>
+  <line x1="755.0" y1="706.0" x2="755" y2="835" class="conn"/>
+  <line x1="755" y1="835" x2="755.0" y2="980.0" class="conn"/>
+  <line x1="890.0" y1="568.0" x2="1040" y2="390" class="conn"/>
+  <line x1="1040" y1="390" x2="1190.0" y2="258.0" class="conn"/>
+  <line x1="1440.0" y1="218.0" x2="1585" y2="225" class="conn"/>
+  <line x1="1585" y1="225" x2="1730.0" y2="207.0" class="conn"/>
+  <line x1="890.0" y1="628.0" x2="1040" y2="625" class="conn"/>
+  <line x1="1040" y1="625" x2="1190.0" y2="640.0" class="conn"/>
+  <line x1="890.0" y1="678.0" x2="1040" y2="865" class="conn"/>
+  <line x1="1040" y1="865" x2="1190.0" y2="1000.0" class="conn"/>
+  <line x1="1730.0" y1="1029.0" x2="1585" y2="1045" class="conn"/>
+  <line x1="1585" y1="1045" x2="1440.0" y2="1040.0" class="conn"/>
+  <g filter="url(#shadow)">
+    <rect x="80" y="130" width="250" height="220" class="ent-box"/>
+    <path d="M 80 136 Q 80 130 86 130 L 324 130 Q 330 130 330 136 L 330 164 L 80 164 Z" class="ent-hdr"/>
+    <text x="205.0" y="152" class="ent-title">CLIENTE</text>
+    <circle cx="96" cy="180" r="4" fill="#1d4ed8"/>
+    <text x="108" y="184" class="attr-pk">id_cliente</text>
+    <circle cx="96" cy="202" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="108" y="206" class="attr-txt">nome</text>
+    <circle cx="96" cy="224" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="108" y="228" class="attr-txt">tipo_pessoa</text>
+    <circle cx="96" cy="246" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="108" y="250" class="attr-txt">cpf_cnpj</text>
+    <text x="320" y="250" class="attr-tag" text-anchor="end">(único)</text>
+    <circle cx="96" cy="268" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="108" y="272" class="attr-txt">email</text>
+    <text x="320" y="272" class="attr-tag" text-anchor="end">(único)</text>
+    <circle cx="96" cy="290" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="108" y="294" class="attr-txt">telefone</text>
+    <circle cx="96" cy="312" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="108" y="316" class="attr-txt">data_cadastro</text>
+    <circle cx="96" cy="334" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="108" y="338" class="attr-txt">ativo</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="80" y="540" width="250" height="220" class="ent-box"/>
+    <path d="M 80 546 Q 80 540 86 540 L 324 540 Q 330 540 330 546 L 330 574 L 80 574 Z" class="ent-hdr"/>
+    <text x="205.0" y="562" class="ent-title">ENDERECO</text>
+    <circle cx="96" cy="590" r="4" fill="#1d4ed8"/>
+    <text x="108" y="594" class="attr-pk">id_endereco</text>
+    <circle cx="96" cy="612" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="108" y="616" class="attr-txt">logradouro</text>
+    <circle cx="96" cy="634" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="108" y="638" class="attr-txt">numero</text>
+    <circle cx="96" cy="656" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="108" y="660" class="attr-txt">complemento</text>
+    <text x="320" y="660" class="attr-tag" text-anchor="end">(opc)</text>
+    <circle cx="96" cy="678" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="108" y="682" class="attr-txt">bairro</text>
+    <circle cx="96" cy="700" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="108" y="704" class="attr-txt">cidade</text>
+    <circle cx="96" cy="722" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="108" y="726" class="attr-txt">uf</text>
+    <circle cx="96" cy="744" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="108" y="748" class="attr-txt">cep</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="620" y="110" width="270" height="220" class="ent-box"/>
+    <path d="M 620 116 Q 620 110 626 110 L 884 110 Q 890 110 890 116 L 890 144 L 620 144 Z" class="ent-hdr"/>
+    <text x="755.0" y="132" class="ent-title">PLANO</text>
+    <circle cx="636" cy="160" r="4" fill="#1d4ed8"/>
+    <text x="648" y="164" class="attr-pk">id_plano</text>
+    <circle cx="636" cy="182" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="648" y="186" class="attr-txt">nome</text>
+    <text x="880" y="186" class="attr-tag" text-anchor="end">(único)</text>
+    <circle cx="636" cy="204" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="648" y="208" class="attr-txt">velocidade_download_mbps</text>
+    <circle cx="636" cy="226" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="648" y="230" class="attr-txt">velocidade_upload_mbps</text>
+    <circle cx="636" cy="248" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="648" y="252" class="attr-txt">tecnologia</text>
+    <circle cx="636" cy="270" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="648" y="274" class="attr-txt">valor_mensal</text>
+    <circle cx="636" cy="292" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="648" y="296" class="attr-txt">fidelidade_meses</text>
+    <circle cx="636" cy="314" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="648" y="318" class="attr-txt">ativo</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="620" y="530" width="270" height="176" class="ent-box"/>
+    <path d="M 620 536 Q 620 530 626 530 L 884 530 Q 890 530 890 536 L 890 564 L 620 564 Z" class="ent-hdr"/>
+    <text x="755.0" y="552" class="ent-title">CONTRATO</text>
+    <circle cx="636" cy="580" r="4" fill="#1d4ed8"/>
+    <text x="648" y="584" class="attr-pk">id_contrato</text>
+    <circle cx="636" cy="602" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="648" y="606" class="attr-txt">data_inicio</text>
+    <circle cx="636" cy="624" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="648" y="628" class="attr-txt">data_fim</text>
+    <text x="880" y="628" class="attr-tag" text-anchor="end">(opc)</text>
+    <circle cx="636" cy="646" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="648" y="650" class="attr-txt">dia_vencimento</text>
+    <circle cx="636" cy="668" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="648" y="672" class="attr-txt">valor_contratado</text>
+    <circle cx="636" cy="690" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="648" y="694" class="attr-txt">status</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="620" y="980" width="270" height="154" class="ent-box"/>
+    <path d="M 620 986 Q 620 980 626 980 L 884 980 Q 890 980 890 986 L 890 1014 L 620 1014 Z" class="ent-hdr"/>
+    <text x="755.0" y="1002" class="ent-title">SERVICO_ADICIONAL</text>
+    <circle cx="636" cy="1030" r="4" fill="#1d4ed8"/>
+    <text x="648" y="1034" class="attr-pk">id_servico</text>
+    <circle cx="636" cy="1052" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="648" y="1056" class="attr-txt">nome</text>
+    <text x="880" y="1056" class="attr-tag" text-anchor="end">(único)</text>
+    <circle cx="636" cy="1074" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="648" y="1078" class="attr-txt">descricao</text>
+    <circle cx="636" cy="1096" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="648" y="1100" class="attr-txt">valor_mensal</text>
+    <circle cx="636" cy="1118" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="648" y="1122" class="attr-txt">ativo</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="1190" y="130" width="250" height="176" class="ent-box"/>
+    <path d="M 1190 136 Q 1190 130 1196 130 L 1434 130 Q 1440 130 1440 136 L 1440 164 L 1190 164 Z" class="ent-hdr"/>
+    <text x="1315.0" y="152" class="ent-title">FATURA</text>
+    <circle cx="1206" cy="180" r="4" fill="#1d4ed8"/>
+    <text x="1218" y="184" class="attr-pk">id_fatura</text>
+    <circle cx="1206" cy="202" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="1218" y="206" class="attr-txt">competencia</text>
+    <circle cx="1206" cy="224" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="1218" y="228" class="attr-txt">data_emissao</text>
+    <circle cx="1206" cy="246" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="1218" y="250" class="attr-txt">data_vencimento</text>
+    <circle cx="1206" cy="268" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="1218" y="272" class="attr-txt">valor_total</text>
+    <circle cx="1206" cy="290" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="1218" y="294" class="attr-txt">status</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="1730" y="130" width="260" height="154" class="ent-box"/>
+    <path d="M 1730 136 Q 1730 130 1736 130 L 1984 130 Q 1990 130 1990 136 L 1990 164 L 1730 164 Z" class="ent-hdr"/>
+    <text x="1860.0" y="152" class="ent-title">PAGAMENTO</text>
+    <circle cx="1746" cy="180" r="4" fill="#1d4ed8"/>
+    <text x="1758" y="184" class="attr-pk">id_pagamento</text>
+    <circle cx="1746" cy="202" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="1758" y="206" class="attr-txt">data_pagamento</text>
+    <circle cx="1746" cy="224" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="1758" y="228" class="attr-txt">valor_pago</text>
+    <circle cx="1746" cy="246" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="1758" y="250" class="attr-txt">forma_pagamento</text>
+    <circle cx="1746" cy="268" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="1758" y="272" class="attr-txt">codigo_transacao</text>
+    <text x="1980" y="272" class="attr-tag" text-anchor="end">(único)</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="1190" y="530" width="250" height="220" class="ent-box"/>
+    <path d="M 1190 536 Q 1190 530 1196 530 L 1434 530 Q 1440 530 1440 536 L 1440 564 L 1190 564 Z" class="ent-hdr"/>
+    <text x="1315.0" y="552" class="ent-title">EQUIPAMENTO</text>
+    <circle cx="1206" cy="580" r="4" fill="#1d4ed8"/>
+    <text x="1218" y="584" class="attr-pk">id_equipamento</text>
+    <circle cx="1206" cy="602" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="1218" y="606" class="attr-txt">numero_serie</text>
+    <text x="1430" y="606" class="attr-tag" text-anchor="end">(único)</text>
+    <circle cx="1206" cy="624" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="1218" y="628" class="attr-txt">mac_address</text>
+    <text x="1430" y="628" class="attr-tag" text-anchor="end">(único)</text>
+    <circle cx="1206" cy="646" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="1218" y="650" class="attr-txt">fabricante</text>
+    <circle cx="1206" cy="668" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="1218" y="672" class="attr-txt">modelo</text>
+    <circle cx="1206" cy="690" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="1218" y="694" class="attr-txt">tipo</text>
+    <circle cx="1206" cy="712" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="1218" y="716" class="attr-txt">data_aquisicao</text>
+    <circle cx="1206" cy="734" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="1218" y="738" class="attr-txt">status</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="1190" y="930" width="250" height="220" class="ent-box"/>
+    <path d="M 1190 936 Q 1190 930 1196 930 L 1434 930 Q 1440 930 1440 936 L 1440 964 L 1190 964 Z" class="ent-hdr"/>
+    <text x="1315.0" y="952" class="ent-title">CHAMADO_SUPORTE</text>
+    <circle cx="1206" cy="980" r="4" fill="#1d4ed8"/>
+    <text x="1218" y="984" class="attr-pk">id_chamado</text>
+    <circle cx="1206" cy="1002" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="1218" y="1006" class="attr-txt">protocolo</text>
+    <text x="1430" y="1006" class="attr-tag" text-anchor="end">(único)</text>
+    <circle cx="1206" cy="1024" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="1218" y="1028" class="attr-txt">categoria</text>
+    <circle cx="1206" cy="1046" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="1218" y="1050" class="attr-txt">prioridade</text>
+    <circle cx="1206" cy="1068" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="1218" y="1072" class="attr-txt">data_abertura</text>
+    <circle cx="1206" cy="1090" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="1218" y="1094" class="attr-txt">data_fechamento</text>
+    <text x="1430" y="1094" class="attr-tag" text-anchor="end">(opc)</text>
+    <circle cx="1206" cy="1112" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="1218" y="1116" class="attr-txt">status</text>
+    <circle cx="1206" cy="1134" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="1218" y="1138" class="attr-txt">descricao</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="1730" y="930" width="260" height="198" class="ent-box"/>
+    <path d="M 1730 936 Q 1730 930 1736 930 L 1984 930 Q 1990 930 1990 936 L 1990 964 L 1730 964 Z" class="ent-hdr"/>
+    <text x="1860.0" y="952" class="ent-title">TECNICO</text>
+    <circle cx="1746" cy="980" r="4" fill="#1d4ed8"/>
+    <text x="1758" y="984" class="attr-pk">id_tecnico</text>
+    <circle cx="1746" cy="1002" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="1758" y="1006" class="attr-txt">nome</text>
+    <circle cx="1746" cy="1024" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="1758" y="1028" class="attr-txt">cpf</text>
+    <text x="1980" y="1028" class="attr-tag" text-anchor="end">(único)</text>
+    <circle cx="1746" cy="1046" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="1758" y="1050" class="attr-txt">email</text>
+    <text x="1980" y="1050" class="attr-tag" text-anchor="end">(único)</text>
+    <circle cx="1746" cy="1068" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="1758" y="1072" class="attr-txt">telefone</text>
+    <circle cx="1746" cy="1090" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="1758" y="1094" class="attr-txt">especialidade</text>
+    <circle cx="1746" cy="1112" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="1758" y="1116" class="attr-txt">ativo</text>
+  </g>
+  <polygon points="205,399 271,435 205,471 139,435" class="rel-dia" filter="url(#shadow)"/>
+  <text x="205" y="439" class="rel-txt">POSSUI</text>
+  <rect x="181.0" y="359.4" width="48" height="22" class="card-bg"/>
+  <text x="205.0" y="374.4" class="card-txt">(1,1)</text>
+  <rect x="181.0" y="503.8" width="48" height="22" class="card-bg"/>
+  <text x="205.0" y="518.8" class="card-txt">(1,N)</text>
+  <polygon points="465,324 531,360 465,396 399,360" class="rel-dia" filter="url(#shadow)"/>
+  <text x="465" y="364" class="rel-txt">FIRMA</text>
+  <rect x="338.4" y="303.4" width="48" height="22" class="card-bg"/>
+  <text x="362.4" y="318.4" class="card-txt">(1,1)</text>
+  <rect x="558.8" y="510.9" width="48" height="22" class="card-bg"/>
+  <text x="582.8" y="525.9" class="card-txt">(0,N)</text>
+  <polygon points="465,599 531,635 465,671 399,635" class="rel-dia" filter="url(#shadow)"/>
+  <text x="465" y="639" class="rel-txt">INSTALA_EM</text>
+  <rect x="338.4" y="620.2" width="48" height="22" class="card-bg"/>
+  <text x="362.4" y="635.2" class="card-txt">(1,1)</text>
+  <rect x="558.8" y="637.7" width="48" height="22" class="card-bg"/>
+  <text x="582.8" y="652.7" class="card-txt">(0,N)</text>
+  <polygon points="755,379 821,415 755,451 689,415" class="rel-dia" filter="url(#shadow)"/>
+  <text x="755" y="419" class="rel-txt">DEFINE</text>
+  <rect x="731.0" y="339.4" width="48" height="22" class="card-bg"/>
+  <text x="755.0" y="354.4" class="card-txt">(1,1)</text>
+  <rect x="731.0" y="491.4" width="48" height="22" class="card-bg"/>
+  <text x="755.0" y="506.4" class="card-txt">(0,N)</text>
+  <polygon points="755,799 821,835 755,871 689,835" class="rel-dia" filter="url(#shadow)"/>
+  <text x="755" y="839" class="rel-txt">CONTRATA</text>
+  <rect x="731.0" y="726.0" width="48" height="22" class="card-bg"/>
+  <text x="755.0" y="741.0" class="card-txt">(0,N)</text>
+  <rect x="731.0" y="934.2" width="48" height="22" class="card-bg"/>
+  <text x="755.0" y="949.2" class="card-txt">(0,N)</text>
+  <line x1="821" y1="835" x2="855" y2="836.0" stroke="#d97706" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <rect x="855" y="793" width="175" height="86" class="rel-attr-box"/>
+  <text x="865" y="811" class="attr-tag" font-weight="700">Atributos de CONTRATA:</text>
+  <circle cx="871" cy="827" r="3.5" fill="#fffbeb" stroke="#b45309" stroke-width="1.5"/>
+  <text x="881" y="831" class="attr-txt">data_adesao</text>
+  <circle cx="871" cy="847" r="3.5" fill="#fffbeb" stroke="#b45309" stroke-width="1.5"/>
+  <text x="881" y="851" class="attr-txt">valor_cobrado</text>
+  <circle cx="871" cy="867" r="3.5" fill="#fffbeb" stroke="#b45309" stroke-width="1.5"/>
+  <text x="881" y="871" class="attr-txt">ativo</text>
+  <polygon points="1040,354 1106,390 1040,426 974,390" class="rel-dia" filter="url(#shadow)"/>
+  <text x="1040" y="394" class="rel-txt">GERA</text>
+  <rect x="902.0" y="514.3" width="48" height="22" class="card-bg"/>
+  <text x="926.0" y="529.3" class="card-txt">(1,1)</text>
+  <rect x="1130.0" y="278.7" width="48" height="22" class="card-bg"/>
+  <text x="1154.0" y="293.7" class="card-txt">(0,N)</text>
+  <polygon points="1585,189 1651,225 1585,261 1519,225" class="rel-dia" filter="url(#shadow)"/>
+  <text x="1585" y="229" class="rel-txt">RECEBE</text>
+  <rect x="1450.8" y="208.7" width="48" height="22" class="card-bg"/>
+  <text x="1474.8" y="223.7" class="card-txt">(1,1)</text>
+  <rect x="1671.2" y="200.3" width="48" height="22" class="card-bg"/>
+  <text x="1695.2" y="215.3" class="card-txt">(0,N)</text>
+  <polygon points="1040,589 1106,625 1040,661 974,625" class="rel-dia" filter="url(#shadow)"/>
+  <text x="1040" y="629" class="rel-txt">ALOCA</text>
+  <rect x="902.0" y="616.3" width="48" height="22" class="card-bg"/>
+  <text x="926.0" y="631.3" class="card-txt">(0,1)</text>
+  <rect x="1130.0" y="625.4" width="48" height="22" class="card-bg"/>
+  <text x="1154.0" y="640.4" class="card-txt">(0,N)</text>
+  <polygon points="1040,829 1106,865 1040,901 974,865" class="rel-dia" filter="url(#shadow)"/>
+  <text x="1040" y="869" class="rel-txt">ORIGINA</text>
+  <rect x="902.0" y="711.9" width="48" height="22" class="card-bg"/>
+  <text x="926.0" y="726.9" class="card-txt">(1,1)</text>
+  <rect x="1130.0" y="956.6" width="48" height="22" class="card-bg"/>
+  <text x="1154.0" y="971.6" class="card-txt">(0,N)</text>
+  <polygon points="1585,1009 1651,1045 1585,1081 1519,1045" class="rel-dia" filter="url(#shadow)"/>
+  <text x="1585" y="1049" class="rel-txt">ATENDE</text>
+  <rect x="1671.2" y="1021.8" width="48" height="22" class="card-bg"/>
+  <text x="1695.2" y="1036.8" class="card-txt">(0,1)</text>
+  <rect x="1450.8" y="1030.2" width="48" height="22" class="card-bg"/>
+  <text x="1474.8" y="1045.2" class="card-txt">(0,N)</text>
+  <rect x="60" y="1215" width="1980" height="95" class="legend-box"/>
+  <text x="80" y="1241" class="ent-title" text-anchor="start">LEGENDA (Notação brModelo / Carlos Heuser)</text>
+  <rect x="80" y="1257" width="26" height="18" class="ent-box"/>
+  <text x="114" y="1271" class="legend-txt">Entidade</text>
+  <polygon points="210,1255 232,1266 210,1277 188,1266" class="rel-dia"/>
+  <text x="242" y="1271" class="legend-txt">Relacionamento</text>
+  <circle cx="375" cy="1266" r="4.5" fill="#1d4ed8"/>
+  <text x="388" y="1271" class="legend-txt">Atributo Identificador (PK conceitual)</text>
+  <circle cx="665" cy="1266" r="4" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+  <text x="678" y="1271" class="legend-txt">Atributo descritivo | (único) = UNIQUE | (opc) = Opcional</text>
+  <rect x="1080" y="1255" width="48" height="22" class="card-bg"/>
+  <text x="1104" y="1270" class="card-txt">(0,N)</text>
+  <text x="1138" y="1271" class="legend-txt">Cardinalidade (mínima, máxima)</text>
+  <text x="80" y="1297" class="subtitle">Observação: No Modelo Físico (Etapa 3), o relacionamento N:N CONTRATA origina a 11ª tabela (contrato_servico) e as FKs são materializadas nas tabelas.</text>
+</svg>
